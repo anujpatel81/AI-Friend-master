@@ -111,7 +111,7 @@ Feel free to fork this repo and submit pull requests! Suggestions and improvemen
 
 For any inquiries or collaboration ideas, feel free to reach out:
 **Piyush Kumar Seth**  
-📧   piyushseth1998@gmail.com
+📧    anujkumarpatel852@gmail.com
 🔗 [LinkedIn](https://github.com/anujpatel81)
 
 ---
