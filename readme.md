@@ -85,11 +85,7 @@ AI Friend is a smart, web-based chatbot built to offer **emotional support** and
 
 
 
----
 
-## 🏆 Achievements
-
-- 🥉 **3rd Place** – IEEE Hackathon @ SAGE University
 
 ---
 
@@ -116,16 +112,12 @@ Feel free to fork this repo and submit pull requests! Suggestions and improvemen
 For any inquiries or collaboration ideas, feel free to reach out:
 **Piyush Kumar Seth**  
 📧   piyushseth1998@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/piyush-seth-646275218/)
+🔗 [LinkedIn](https://github.com/anujpatel81)
 
 ---
 
-## 👥 Team Members
 
-- **[Suraj Kumar Yadav](https://github.com/123suraj-sky)** – Data Engineer  
-- **[Piyush Kumar Seth](https://github.com/Piyushseth55)** – Backend Developer  
-- **[Jagannath Nayak](https://github.com/jagsbit)** – Full Stack Developer  
-- **[Shravan Choudhary](https://github.com/Silentman87)** – Frontend Developer
+
 
 
 ---
